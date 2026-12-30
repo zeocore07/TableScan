@@ -4,7 +4,9 @@
 
 ## التحميل المباشر (APK)
 
-قم بتحميل أحدث نسخة مباشرة من صفحة [الإصدارات (Releases)](https://github.com/zeocore07/TableScan/releases/latest).
+- **[تحميل TableScan-v1.0.0.apk مباشرة](https://raw.githubusercontent.com/zeocore07/TableScan/apk-release/TableScan-v1.0.0.apk)** (~30 MB • Android 7.0+)
+- أو عبر [صفحة الإصدار على GitHub](https://github.com/zeocore07/TableScan/releases/tag/v1.0.0)
+- **SHA-256:** `cb6e44e3f6dfc265729c582734b2992eac48e37895f5ba81c2b9423a0d60bb10`
 
 ## الميزات الرئيسية
 
